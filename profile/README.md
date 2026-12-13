@@ -1,28 +1,32 @@
-# `{ }` JSONBourneAI — Classified AI Workflows & Blueprints
+![JSONBourneAI](https://static.jsonbourneai.com/static/github.jpeg?v=1)
 
-Welcome to the official engineering vault of **JSONBourneAI**. 
-Every week, we declassify production-ready AI agents, self-hosted **n8n** architectures, and **Model Context Protocol (MCP)** integrations — zero hype, zero boilerplate.
+# `{ }` JSONBourneAI -- Classified AI Workflows & Blueprints
+
+Welcome to the official engineering vault of **JSONBourneAI**.
+Every week, we declassify production-ready AI agents, self-hosted **n8n** architectures, and **Model Context Protocol (MCP)** integrations -- zero hype, zero boilerplate.
 
 ---
 
 ### Quick Access Links
-* **YouTube Operations:** [@JSONBourneAI](https://www.youtube.com/@JSONBourneAI)
-* **Declassified `.json` Dossiers:** [jsonbourneai.com](https://jsonbourneai.com)
-* **Weekly Briefing (Free):** [jsonbourneai.com/subscribe](https://jsonbourneai.com/subscribe)
+- **Blueprint Vault:** [jsonbourneai.com](https://jsonbourneai.com)
+- **Public Dossiers Documentation:** [JSONBourneAI/dossiers](https://github.com/JSONBourneAI/dossiers)
+- **YouTube Operations:** [jsonbourneai.com/youtube](https://jsonbourneai.com/youtube)
+- **Weekly Briefing (Free):** [jsonbourneai.com/subscribe](https://jsonbourneai.com/subscribe)
 
 ---
 
 ### Core Tech Stack
-`n8n (Self-Hosted)` | `Docker` | `Model Context Protocol (MCP)` | `Make` | `Supabase / Qdrant` | `Python`
+`n8n (Self-Hosted)` | `Docker` | `Model Context Protocol (MCP)` | `OpenAI / Gemini` | `Supabase / Qdrant` | `Python`
 
 ---
 
 ### Active Mission Dossiers
-| ID | Mission Title | Stack | Blueprint |
-| :--- | :--- | :--- | :--- |
-| **#01** | Your First Autonomous AI Agent in 20 Min | `n8n` `OpenAI/Gemini` `Notion` | [Get `.json`](https://jsonbourneai.com/dossier-01) |
-| **#02** | $0 Unlimited Local AI Automation Setup | `Docker` `n8n` `Ollama` | *Incoming* |
+
+| ID | Mission Title | Stack | Status | Documentation | Blueprint |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **#01** | Your First Autonomous AI Agent | `n8n` `OpenAI / Gemini` `Gmail` `Notion` | `DECLASSIFIED` | [Read Docs](https://jsonbourneai.com/dossier-01-docs) | [Get `.json`](https://jsonbourneai.com/dossier-01) |
+| **#02** | $0 Unlimited Local AI Automation Setup | `Docker` `n8n` `Ollama` | `LOCKED` | Incoming | Incoming |
 
 ---
 
-> **Security Notice:** All blueprints provided in our repositories use placeholder credentials. Never commit your real `.env` files, Webhook URLs, or API keys when forking workflows.
+> **Security Notice:** All blueprints distributed through the JSONBourneAI Vault use placeholder credentials. Never commit your real `.env` files, Webhook URLs, or API keys when forking workflows.
