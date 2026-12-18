@@ -25,7 +25,6 @@ Every week, we declassify production-ready AI agents, self-hosted **n8n** archit
 | ID | Mission Title | Stack | Status | Documentation | Blueprint |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **#01** | Your First Autonomous AI Agent | `n8n` `OpenAI / Gemini` `Gmail` `Notion` | `DECLASSIFIED` | [Read Docs](https://jsonbourneai.com/01/dossier01/docs) | [Get `.json`](https://jsonbourneai.com/01/dossier01) |
-| **#02** | $0 Unlimited Local AI Automation Setup | `Docker` `n8n` `Ollama` | `LOCKED` | Incoming | Incoming |
 
 ---
 
