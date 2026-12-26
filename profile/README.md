@@ -26,6 +26,7 @@ Every week, we declassify production-ready AI agents, self-hosted **n8n** archit
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **#01** | Your First Autonomous AI Agent | `n8n` `OpenAI / Gemini` `Gmail` `Notion` | `DECLASSIFIED` | [Read Docs](https://jsonbourneai.com/01/dossier01/docs) | [Get `.json`](https://jsonbourneai.com/01/dossier01) |
 | **#02** | $0 Self-Hosted n8n Docker Stack | `Docker` `n8n Self-Hosted` `Ollama` | `DECLASSIFIED` | [Read Docs](https://jsonbourneai.com/01/dossier02/docs/n8n-ollama-docker-stack) | [Get `.json`](https://jsonbourneai.com/01/dossier02) |
+| **#03** | MCP Tool-Discovery AI Agent | `n8n` `Model Context Protocol (MCP)` `Gemini / Ollama` | `LOCKED` | Drops 2026-12-29 | Incoming |
 
 ---
 
